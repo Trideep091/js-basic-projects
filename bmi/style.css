@@ -1,0 +1,28 @@
+body{
+    background-color: rgb(31, 30, 27);
+}
+.container{
+    margin: 250px auto;
+    width: 30%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+    background-color: darkgoldenrod;
+}
+.container h1{
+    color:blanchedalmond;
+}
+form{
+    color: azure;
+}
+button{
+    padding: 5px 15px;
+    color: brown;
+    border-radius: 23px;
+    border: none;
+    margin-bottom: 20px;
+}
